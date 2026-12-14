@@ -18,6 +18,7 @@ import "./App.css";
 
 const resume = "https://atharva-personal-portfolio.vercel.app/Atharva_Patil_Resume%20(3)%20(1).pdf";
 
+
 const skills = [
   "Python",
   "SQL",
@@ -127,12 +128,12 @@ function App() {
                 </a>
 
                 <a
-                  href={resume}
-                  download="Atharva_Patil_Resume.pdf"
-                  className="btn btn-outline"
-                >
-                  <Download size={18} /> Download Resume
-                </a>
+  href={resume}
+  download="Atharva_Patil_Resume.pdf"
+  className="btn btn-outline"
+>
+  <Download size={18} /> Download Resume
+</a>
               </div>
             </motion.div>
           </div>
