@@ -16,7 +16,7 @@ import {
 
 import "./App.css";
 
-const resume = "/Atharva_Patil_Resume.pdf";
+const resume = "/Atharva_Patil_Resume%20(3)%20(1).pdf";
 
 const skills = [
   "Python",
