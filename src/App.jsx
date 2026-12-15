@@ -119,13 +119,13 @@ function App() {
                 </a>
 
                 <a
-                  href={resume}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn btn-outline"
-                >
-                  <FileText size={18} /> View Resume
-                </a>
+  href="/Atharva_Patil_Resume%20(3)%20(1).pdf"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="btn btn-outline"
+>
+  <FileText size={18} /> View Resume
+</a>
 
                <a
   href="/Atharva_Patil_Resume%20(3)%20(1).pdf"
