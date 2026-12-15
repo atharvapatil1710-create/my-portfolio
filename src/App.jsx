@@ -127,12 +127,13 @@ function App() {
                   <FileText size={18} /> View Resume
                 </a>
 
-                <a
+               <a
   href={resume}
-  download="Atharva_Patil_Resume.pdf"
+  target="_blank"
+  rel="noopener noreferrer"
   className="btn btn-outline"
 >
-  <Download size={18} /> Download Resume
+  Download Resume
 </a>
               </div>
             </motion.div>
