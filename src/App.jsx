@@ -5,19 +5,15 @@ import {
   Users,
   Mail,
   ArrowUpRight,
-  Download,
   Code2,
-  Database,
-  BrainCircuit,
   ChartNoAxesCombined,
-  FileText,
-  ExternalLink
+  FileText
 } from "lucide-react";
 
 import "./App.css";
 
+// Both resume buttons use this exact PDF file in the public folder.
 const resume = "/Atharva_Patil_Resume%20(3)%20(1).pdf";
-
 
 const skills = [
   "Python",
@@ -119,23 +115,21 @@ function App() {
                 </a>
 
                 <a
-  href="/Atharva_Patil_Resume%20(3)%20(1).pdf"
-  target="_blank"
-  rel="noopener noreferrer"
-  className="btn btn-outline"
->
-  <FileText size={18} /> View Resume
-</a>
+                  href={resume}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-outline"
+                >
+                  <FileText size={18} /> View Resume
+                </a>
 
-               <a
-  href="/Atharva_Patil_Resume%20(3)%20(1).pdf"
-  target="_blank"
-  rel="noopener noreferrer"
-  className="btn btn-outline"
->
-  Download Resume
-</a>
-
+                <a
+                  href={resume}
+                  download="Atharva_Patil_Resume.pdf"
+                  className="btn btn-outline"
+                >
+                  Download Resume
+                </a>
               </div>
             </motion.div>
           </div>
