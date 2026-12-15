@@ -128,8 +128,9 @@ function App() {
                 </a>
 
                <a
-  href={resume}
-  download="Atharva_Patil_Resume.pdf"
+  href="/Atharva_Patil_Resume%20(3)%20(1).pdf"
+  target="_blank"
+  rel="noopener noreferrer"
   className="btn btn-outline"
 >
   Download Resume
