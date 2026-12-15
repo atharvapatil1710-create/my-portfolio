@@ -129,12 +129,12 @@ function App() {
 
                <a
   href={resume}
-  target="_blank"
-  rel="noopener noreferrer"
+  download="Atharva_Patil_Resume.pdf"
   className="btn btn-outline"
 >
   Download Resume
 </a>
+
               </div>
             </motion.div>
           </div>
